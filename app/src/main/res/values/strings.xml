@@ -1,4 +1,15 @@
 <resources>
     <string name="app_name">Talent_K24411T</string>
     <string name="str_calculator_application">Calculator application</string>
+    <string name="str_amount_tax_application">Amount Tax application</string>
+    <string name="str_salary">Salary:</string>
+    <string name="str_salary_net">Net salary:</string>
+    <string name="str_tax_simple">Tax Simple</string>
+    <string name="str_tax_full_topping">Tax Full</string>
+    <string name="str_tax_amount">Tax Amount:</string>
+    <string name="str_dependents">Number of dependents:</string>
+    <string name="str_close">Close</string>
+    <string name="str_ask_for_close">Are you sure want to exit?</string>
+    <string name="str_say_yes">yes</string>
+    <string name="str_say_no">no</string>
 </resources>

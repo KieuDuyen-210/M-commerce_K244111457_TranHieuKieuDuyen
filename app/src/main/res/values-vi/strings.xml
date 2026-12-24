@@ -1,4 +1,15 @@
 <resources>
     <string name="app_name">Talent_K24411T</string>
     <string name="str_calculator_application">Máy tính bỏ túi</string>
+    <string name="str_amount_tax_application">Ứng dụng tính thuế</string>
+    <string name="str_salary">Tiền lương:</string>
+    <string name="str_salary_net">Lương Net:</string>
+    <string name="str_tax_simple">Tính thuế cơ bản</string>
+    <string name="str_tax_full_topping">Tính thuế đầy đủ</string>
+    <string name="str_tax_amount">Tax Amount:</string>
+    <string name="str_dependents">Số người phụ thuộc:</string>
+    <string name="str_close">Close</string>
+    <string name="str_ask_for_close">Are you sure want to exit?</string>
+    <string name="str_say_yes">yes</string>
+    <string name="str_say_no">no</string>
 </resources>

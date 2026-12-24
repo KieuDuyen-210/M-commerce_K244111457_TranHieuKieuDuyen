@@ -29,4 +29,10 @@ public class MainFunctionActivity extends AppCompatActivity {
         startActivity(intent);
 
     }
+
+    public void openAmountTaxApp(View view) {
+        Intent intent=new Intent(MainFunctionActivity.this, AmountTaxActivity.class);
+        startActivity(intent);
+
+    }
 }
