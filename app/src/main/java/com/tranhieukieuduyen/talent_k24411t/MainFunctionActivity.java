@@ -25,14 +25,7 @@ public class MainFunctionActivity extends AppCompatActivity {
     }
 
     public void openCalculatorApp(View view) {
-        Intent intent=new Intent(MainFunctionActivity.this, CalculatorActivity.class);
+        Intent intent = new Intent(MainFunctionActivity.this, CalculatorActivity.class);
         startActivity(intent);
-
-    }
-
-    public void openAmountTaxApp(View view) {
-        Intent intent=new Intent(MainFunctionActivity.this, AmountTaxActivity.class);
-        startActivity(intent);
-
     }
 }
